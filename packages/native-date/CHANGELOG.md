@@ -11,9 +11,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Upgrade Nitro Modules and Nitrogen generation to 0.37.1.
+- Upgrade Nitro Modules and Nitrogen generation to 0.37.2.
 - Require `react-native-nitro-modules >=0.37.0 <0.38.0` for native integration.
-- Validate the existing native spec against Nitrogen 0.37.1: the generated code is identical to Nitrogen 0.35.7.
+- Validate the existing native spec against Nitrogen 0.37.2: the generated code matches Nitrogen 0.35.7 apart from the repository URL in file headers.
 
 ### Migration
 

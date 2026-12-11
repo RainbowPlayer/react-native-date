@@ -6,8 +6,8 @@ This release upgrades the native integration to Nitro Modules 0.37 while keeping
 
 The package now builds and publishes with:
 
-- `react-native-nitro-modules` 0.37.1 for development and example validation
-- `nitrogen` 0.37.1 for generated native specs
+- `react-native-nitro-modules` 0.37.2 for development and example validation
+- `nitrogen` 0.37.2 for generated native specs
 - `react-native-nitro-modules >=0.37.0 <0.38.0` as the public peer dependency
 
 ## Breaking Changes
@@ -17,9 +17,9 @@ The package now builds and publishes with:
 Consumers must install a Nitro Modules 0.37 release. Nitro Modules 0.35.x and 0.36.x are no longer compatible with this package version.
 
 ```bash
-npm install @bernagl/react-native-date@4.0.0 react-native-nitro-modules@0.37.1
+npm install @bernagl/react-native-date@4.0.0 react-native-nitro-modules@0.37.2
 # or
-yarn add @bernagl/react-native-date@4.0.0 react-native-nitro-modules@0.37.1
+yarn add @bernagl/react-native-date@4.0.0 react-native-nitro-modules@0.37.2
 ```
 
 ## Migration Guide
@@ -27,9 +27,9 @@ yarn add @bernagl/react-native-date@4.0.0 react-native-nitro-modules@0.37.1
 1. Upgrade the packages:
 
    ```bash
-   npm install @bernagl/react-native-date@4.0.0 react-native-nitro-modules@0.37.1
+   npm install @bernagl/react-native-date@4.0.0 react-native-nitro-modules@0.37.2
    # or
-   yarn add @bernagl/react-native-date@4.0.0 react-native-nitro-modules@0.37.1
+   yarn add @bernagl/react-native-date@4.0.0 react-native-nitro-modules@0.37.2
    ```
 
 2. Reinstall iOS pods:
@@ -62,5 +62,5 @@ Expo Go is not supported because this package includes native code.
 - Existing v3.x parsing, formatting, timezone, locale, chain, and async APIs remain unchanged.
 - The version bump is major because the native Nitro peer dependency changed.
 - The peer range intentionally stops before Nitro Modules 0.38 until that line is validated.
-- Nitrogen 0.37.1 generates byte-identical native code for the current spec as Nitrogen 0.35.7.
+- Nitrogen 0.37.2 generates the same native code for the current spec as Nitrogen 0.35.7 (only the repository URL in file headers differs).
 - Nitro Modules 0.36 and 0.37 change only the Nitro View pipeline and Kotlin/JNI internals; `NativeDate` is a plain C++ HybridObject and needs no source changes.
